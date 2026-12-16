@@ -1,0 +1,80 @@
+/* .box{
+    height: 100px;
+    width: 300px;
+    background-color: pink;
+
+    animation-name: fontAnimation;
+    animation-duration: 2s;
+    animation-timing-function: ease-in;
+    animation-delay: 0;
+    animation-iteration-count: 3;
+    animation-duration: alternate;
+    } */
+    /* @keyframes fontAnimation{
+        from{
+            font-size: 20px;}
+        to{
+            font-size: 40px;
+        }
+    }  */
+ /* .box{
+    height: 100px;
+    width: 300px;
+    background-color: pink;
+
+    animation-name: widthAnimation;
+    animation-duration: 3s;
+    animation-timing-function: ease-in;
+    animation-delay: 0;
+    animation-iteration-count: 3;
+    animation-duration: normal;
+}
+
+
+@keyframes widthAnimation{
+    from{
+        width: 20px;}
+    to{
+        width: 400px;
+    }
+}  */
+
+
+
+ .box{
+    height: 100px;
+    width: 300px;
+    background-color: pink;
+
+    /* animation-name: colorAnimation;
+    animation-duration: 3s;
+    animation-timing-function: ease-in;
+    animation-delay: 0;
+    animation-iteration-count: 3;
+    animation-duration: normal; */
+    animation: colorAnimation 3s ease-in 0s infinite;
+}
+
+
+/* @keyframes colorAnimation{
+    from{
+        background-color: green;}
+    to{
+        background-color:red;
+    }
+}  */
+
+
+@keyframes colorAnimation{
+    0%{
+        background-color: green;}
+    50%{
+        background-color:red;
+    }
+    80%{
+        background-color: black;
+    }
+    100%{
+        background-color: blue;
+    }
+} 
